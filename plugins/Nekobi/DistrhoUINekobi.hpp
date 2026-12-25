@@ -24,6 +24,10 @@
 
 #include "NekoWidget.hpp"
 
+#ifdef NEKOBI_ABOUT_OVERLAY // web pages have no second window
+# include "AboutOverlay.hpp"
+#endif
+
 using DGL_NAMESPACE::ImageAboutWindow;
 using DGL_NAMESPACE::ImageButton;
 using DGL_NAMESPACE::ImageKnob;
@@ -69,7 +73,11 @@ protected:
 
 private:
     Image            fImgBackground;
+#ifdef NEKOBI_ABOUT_OVERLAY
+    AboutOverlay     fAboutWindow;
+#else
     ImageAboutWindow fAboutWindow;
+#endif
     NekoWidget       fNeko;
 
     ScopedPointer<ImageButton> fButtonAbout;

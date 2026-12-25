@@ -97,6 +97,7 @@ protected:
 
     void activate() override;
     void deactivate() override;
+    void sampleRateChanged(double newSampleRate) override;
     void run(const float**, float** outputs, uint32_t frames, const MidiEvent* midiEvents, uint32_t midiEventCount) override;
 
     // -------------------------------------------------------------------

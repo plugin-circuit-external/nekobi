@@ -350,6 +350,12 @@ void DistrhoPluginNekobi::deactivate()
         nekobee_synth_all_voices_off(&fSynth);
 }
 
+void DistrhoPluginNekobi::sampleRateChanged(double newSampleRate)
+{
+    fSynth.sample_rate = newSampleRate;
+    fSynth.deltat = 1.0f / (float)newSampleRate;
+}
+
 void DistrhoPluginNekobi::run(const float**, float** outputs, uint32_t frames, const MidiEvent* midiEvents, uint32_t midiEventCount)
 {
     uint32_t framesDone = 0;
