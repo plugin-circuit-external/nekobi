@@ -8,3 +8,20 @@ homepage = "https://github.com/DISTRHO/Nekobi"
 repository = "https://github.com/DISTRHO/Nekobi"
 commit = "276f0c469ac5df04dbfc1265370adc86d38362f7"
 changes = "Built for WebAssembly, with the editor as a separate web module. It follows the host's sample rate, and the about picture opens inside the editor."
+
+# Both are compiled in from DistrhoArtworkNekobi.cpp and named in the about picture
+[[component]]
+name = "oneko cat"
+kind = "artwork"
+license = "LicenseRef-Public-Domain"
+url = "https://metadata.ftp-master.debian.org/changelogs/main/o/oneko/unstable_copyright"
+copyright = ["Cat from oneko by Masayuki Koba, public domain"]
+note = "Pictures of the animated cat. xneko is by Masayuki Koba, Tatsuya Kato made oneko from it. Debian's copyright file for oneko says that its README calls it public domain software"
+
+[[component]]
+name = "Nekobi artwork"
+kind = "artwork"
+license = "GPL-2.0-or-later"
+url = "https://github.com/DISTRHO/Nekobi"
+copyright = ["Artwork by nieee, published as part of DISTRHO Nekobi under GPL-2.0-or-later (see LICENSE), without a notice of its own"]
+note = "Background, knob, slider, buttons and about picture"
