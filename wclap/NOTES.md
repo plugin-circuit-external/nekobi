@@ -16,7 +16,7 @@ Shift and click (default), the waveform switch, the about picture, the cat (also
 state with the editor open and after reopening. With the audio stopped by the host while a note is held: dragging a knob, loading,
 reopening the editor, releasing the note.
 
-The same drags give the same values as in the original's editor, run natively on a Mac. At 100 % the pictures differ from the ones the
+The same drags give the same values as in the original's editor, run natively on a Mac at 100 % scaling. At 100 % the pictures differ from the ones the
 original draws there by at most 2 of 255. At 200 % only fine shades differ.
 
 `module.wasm` was compared with the original, built natively without `-ffast-math` and with the same maths library: eleven scenes of 30 s
@@ -40,5 +40,7 @@ Not tested: the page in a native host, touch.
 - `DistrhoPluginNekobi`: `sampleRateChanged()`. The original takes the sample rate only when it is made. CLAP hosts tell it later, so the
   original's first instance there plays about 1.5 semitones too high at 48 kHz.
 - `DistrhoUINekobi.hpp`: `NEKOBI_ABOUT_OVERLAY` puts `wclap/AboutOverlay.hpp` in the place of the about window.
+- A drag turns the knobs as far at 200 % scaling as at 100 %. In the original they need twice the distance there, because DPF divides the mouse
+  position by the scale factor twice (changed in the kit's copy of DPF).
 
 New are this folder, the workflow, and a line in the README. The original's workflow is gone.

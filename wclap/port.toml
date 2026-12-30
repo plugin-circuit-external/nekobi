@@ -7,7 +7,7 @@ homepage = "https://github.com/DISTRHO/Nekobi"
 [upstream]
 repository = "https://github.com/DISTRHO/Nekobi"
 commit = "276f0c469ac5df04dbfc1265370adc86d38362f7"
-changes = "Built for WebAssembly, with the editor as a separate web module. It follows the host's sample rate, and the about picture opens inside the editor."
+changes = "Built for WebAssembly, with the editor as a separate web module. It follows the host's sample rate, and the about picture opens inside the editor. Knobs turn as far on HiDPI screens as on others."
 
 # Both are compiled in from DistrhoArtworkNekobi.cpp and named in the about picture
 [[component]]
